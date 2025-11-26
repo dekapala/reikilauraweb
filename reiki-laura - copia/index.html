@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Espacio Holístico | Luz y Evolución</title>
+    <meta name="description"
+        content="Reiki Usui, Registros Akáshicos y Oráculo. 10+ años de experiencia. Banfield, Buenos Aires.">
+    <meta name="keywords" content="reiki, terapia holística, registros akáshicos, Buenos Aires">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Lato:wght@300;400;700&display=swap"
+        rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+
+<body>
+    <!-- Audio Player -->
+    <div class="audio-player" onclick="toggleAudio()">
+        <i data-lucide="music"></i>
+    </div>
+    <audio id="bgMusic" loop>
+        <source src="https://cdn.pixabay.com/download/audio/2022/05/27/audio_1808fbf07a.mp3" type="audio/mp3">
+    </audio>
+
+    <!-- Header -->
+    <header class="sticky-header glass">
+        <div class="container header-content">
+            <div class="logo">Luz & Evolución</div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#terapias">Terapias</a></li>
+                    <li><a href="#formacion">Formación</a></li>
+                    <li><a href="#oraculo">Oráculo</a></li>
+                </ul>
+            </nav>
+            <button class="btn-gold">Reservar</button>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section id="inicio" class="hero">
+        <div class="container hero-content">
+            <h1>Sanación, Conexión y Maestría</h1>
+            <p>Más de 10 años guiando almas hacia su equilibrio a través del Reiki Usui, los Registros Akáshicos y la
+                sabiduría del Oráculo.</p>
+            <button class="btn-gold"
+                onclick="document.getElementById('oraculo').scrollIntoView({behavior: 'smooth'})">Probar
+                Oráculo</button>
+        </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="experience glass-panel">
+        <div class="container">
+            <h2>Nuestra Trayectoria</h2>
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <i data-lucide="users" size="40"></i>
+                    <h3>+2000</h3>
+                    <p>Pacientes Atendidos</p>
+                </div>
+                <div class="stat-item">
+                    <i data-lucide="award" size="40"></i>
+                    <h3>10+ Años</h3>
+                    <p>Experiencia</p>
+                </div>
+                <div class="stat-item">
+                    <i data-lucide="book-open" size="40"></i>
+                    <h3>+500</h3>
+                    <p>Alumnos Formados</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="terapias" class="services-section">
+        <div class="container">
+            <h2>Nuestras Terapias</h2>
+            <div class="tabs">
+                <button class="tab-btn active" onclick="openTab('reiki')">Reiki Usui</button>
+                <button class="tab-btn" onclick="openTab('akashicos')">Registros Akáshicos</button>
+                <button class="tab-btn" onclick="openTab('tarot')">Tarot Angélico</button>
+            </div>
+
+            <div id="reiki" class="service-content active glass-panel">
+                <h3>Reiki Usui Tradicional</h3>
+                <p>Técnica de canalización energética para equilibrio físico, emocional y mental.</p>
+                <div class="price-tag">Sesión: $25.000 ARS</div>
+            </div>
+
+            <div id="akashicos" class="service-content glass-panel">
+                <h3>Registros Akáshicos</h3>
+                <p>Accede a la memoria universal de tu alma. Sana vínculos kármicos y descubre tu propósito.</p>
+                <div class="price-tag">Lectura: $45.000 ARS</div>
+            </div>
+
+            <div id="tarot" class="service-content glass-panel">
+                <h3>Tarot Angélico & Oráculo</h3>
+                <p>Fusión de Reiki con guía visual del Oráculo propio de Luz y Evolución.</p>
+                <div class="price-tag">Sesión: $38.000 ARS</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formación -->
+    <section id="formacion" class="courses-section glass-panel">
+        <div class="container">
+            <h2>Escuela de Luz</h2>
+            <div class="courses-grid">
+                <div class="course-card">
+                    <i data-lucide="graduation-cap" size="50"></i>
+                    <h3>Reiki Niveles 1, 2, 3</h3>
+                    <div class="price-tag">$60.000 ARS / nivel</div>
+                </div>
+                <div class="course-card">
+                    <i data-lucide="crown" size="50"></i>
+                    <h3>Maestría Reiki</h3>
+                    <div class="price-tag">$120.000 ARS</div>
+                </div>
+                <div class="course-card">
+                    <i data-lucide="scroll" size="50"></i>
+                    <h3>Lector de Registros</h3>
+                    <div class="price-tag">$90.000 ARS</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <p id="oracleAffirmation"></p>
+    </div>
+    </div>
+    </div>
+    </div>
+    <button class="btn-gold" onclick="resetCard()">Nueva Tirada</button>
+    </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Espacio Holístico. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="assets/js/oracle.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
